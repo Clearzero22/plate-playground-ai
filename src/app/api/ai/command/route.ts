@@ -28,37 +28,54 @@ import {
 
 
 export async function POST(req: NextRequest) {
-  const {
-    apiKey: key,
-    ctx,
-    messages: messagesRaw = [],
-    model,
-  } = await req.json();
-
-  const { children, selection, toolName: toolNameParam } = ctx;
-
-  const editor = createSlateEditor({
-    plugins: BaseEditorKit,
-    selection,
-    value: children,
-  });
-
-  const apiKey = key || process.env.DEEPSEEK_API_KEY;
-
-  if (!apiKey) {
-    return NextResponse.json(
-      { error: 'Missing DeepSeek API key.' },
-      { status: 401 }
-    );
-  }
-
-  const isSelecting = editor.api.isExpanded();
-
-  const deepseekProvider = createDeepSeek({
-    apiKey,
-  });
-
   try {
+    const body = await req.json();
+    const {
+      apiKey: key,
+      ctx,
+      messages: messagesRaw = [],
+      model,
+    } = body;
+
+    // Validate required fields
+    if (!ctx || !ctx.children) {
+      return NextResponse.json(
+        { error: 'Missing required context or children field' },
+        { status: 400 }
+      );
+    }
+
+    const { children, selection, toolName: toolNameParam } = ctx;
+
+    // Validate children array
+    if (!Array.isArray(children)) {
+      return NextResponse.json(
+        { error: 'Invalid children format, expected array' },
+        { status: 400 }
+      );
+    }
+
+    const editor = createSlateEditor({
+      plugins: BaseEditorKit,
+      selection,
+      value: children,
+    });
+
+    const apiKey = key || process.env.DEEPSEEK_API_KEY;
+
+    if (!apiKey) {
+      return NextResponse.json(
+        { error: 'Missing DeepSeek API key.' },
+        { status: 401 }
+      );
+    }
+
+    const isSelecting = editor.api.isExpanded();
+
+    const deepseekProvider = createDeepSeek({
+      apiKey,
+    });
+
     const stream = createUIMessageStream<ChatMessage>({
       execute: async ({ writer }) => {
         let toolName = toolNameParam;
