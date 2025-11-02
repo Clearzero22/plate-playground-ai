@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 
 import localFont from 'next/font/local';
+import { Merriweather } from 'next/font/google';
 import { ThemeProvider } from 'next-themes';
 
 import './globals.css';
@@ -14,6 +15,11 @@ const geistMono = localFont({
   src: './fonts/GeistMonoVF.woff',
   variable: '--font-geist-mono',
   weight: '100 900',
+});
+const merriweather = Merriweather({
+  subsets: ['latin'],
+  variable: '--font-merriweather',
+  weight: ['300', '400', '700', '900'],
 });
 
 export const metadata: Metadata = {
@@ -29,7 +35,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${merriweather.variable} antialiased`}
       >
         <ThemeProvider
           attribute="class"
