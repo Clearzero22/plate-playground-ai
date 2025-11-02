@@ -1,7 +1,7 @@
 import type { ChatMessage, ToolName } from '@/components/editor/use-chat';
 import type { NextRequest } from 'next/server';
 
-import { createGateway } from '@ai-sdk/gateway';
+import { createDeepSeek } from '@ai-sdk/deepseek';
 import {
   type LanguageModel,
   type UIMessageStreamWriter,
@@ -26,6 +26,7 @@ import {
   getGeneratePrompt,
 } from './prompts';
 
+
 export async function POST(req: NextRequest) {
   const {
     apiKey: key,
@@ -42,18 +43,18 @@ export async function POST(req: NextRequest) {
     value: children,
   });
 
-  const apiKey = key || process.env.AI_GATEWAY_API_KEY;
+  const apiKey = key || process.env.DEEPSEEK_API_KEY;
 
   if (!apiKey) {
     return NextResponse.json(
-      { error: 'Missing AI Gateway API key.' },
+      { error: 'Missing DeepSeek API key.' },
       { status: 401 }
     );
   }
 
   const isSelecting = editor.api.isExpanded();
 
-  const gatewayProvider = createGateway({
+  const deepseekProvider = createDeepSeek({
     apiKey,
   });
 
@@ -67,7 +68,7 @@ export async function POST(req: NextRequest) {
             enum: isSelecting
               ? ['generate', 'edit', 'comment']
               : ['generate', 'comment'],
-            model: gatewayProvider(model || 'google/gemini-2.5-flash'),
+            model: deepseekProvider(model || 'deepseek-chat'),
             output: 'enum',
             prompt: getChooseToolPrompt(messagesRaw),
           });
@@ -82,13 +83,13 @@ export async function POST(req: NextRequest) {
 
         const stream = streamText({
           experimental_transform: markdownJoinerTransform(),
-          model: gatewayProvider(model || 'openai/gpt-4o-mini'),
+          model: deepseekProvider(model || 'deepseek-chat'),
           // Not used
           prompt: '',
           tools: {
             comment: getCommentTool(editor, {
               messagesRaw,
-              model: gatewayProvider(model || 'google/gemini-2.5-flash'),
+              model: deepseekProvider(model || 'deepseek-chat'),
               writer,
             }),
           },
@@ -132,7 +133,7 @@ export async function POST(req: NextRequest) {
                     role: 'user',
                   },
                 ],
-                model: gatewayProvider(model || 'openai/gpt-4o-mini'),
+                model: deepseekProvider(model || 'deepseek-chat'),
               };
             }
           },
@@ -143,9 +144,10 @@ export async function POST(req: NextRequest) {
     });
 
     return createUIMessageStreamResponse({ stream });
-  } catch {
+  } catch (error) {
+    console.error('DeepSeek API error:', error);
     return NextResponse.json(
-      { error: 'Failed to process AI request' },
+      { error: 'Failed to process DeepSeek request' },
       { status: 500 }
     );
   }
