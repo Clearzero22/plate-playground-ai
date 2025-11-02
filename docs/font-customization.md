@@ -192,9 +192,110 @@ A: 解决方案：
 2. 使用字体分割技术
 3. 考虑混合字体策略（英文用一种字体，中文用另一种）
 
+## 动态字体切换功能
+
+项目已实现动态字体切换功能，用户可以在编辑器中实时切换不同的字体。
+
+### 功能特性
+
+1. **实时切换** - 无需刷新页面即可切换字体
+2. **本地存储** - 字体偏好会自动保存到 localStorage
+3. **多种选择** - 提供多种预设字体选项
+4. **预览功能** - 在选择时可以看到字体预览效果
+
+### 可用字体
+
+| 字体名称 | 类型 | 特点 | 适用场景 |
+|---------|------|------|---------|
+| Merriweather | 衬线 | 现代衬线，屏幕阅读优化 | 长文本阅读、文档编辑 |
+| Inter | 无衬线 | 现代 UI 字体，数字化界面 | UI 界面、短文本 |
+| Georgia | 衬线 | 经典衬线，系统内置 | 传统文档、正式文本 |
+| System | 系统 | 系统默认字体 | 保持系统一致性 |
+
+### 组件架构
+
+```
+src/
+├── components/ui/
+│   ├── font-selector.tsx      # 字体选择下拉组件
+│   └── font-wrapper.tsx       # 字体应用包装器
+├── hooks/
+│   └── use-font.ts           # 字体状态管理 Hook
+└── app/
+    ├── layout.tsx            # 字体 Provider 配置
+    └── globals.css           # 字体 CSS 变量定义
+```
+
+### 技术实现
+
+#### 1. 字体状态管理
+
+```typescript
+// use-font.ts
+export function useFont() {
+  const context = useContext(FontContext);
+  return { font, setFont }; // 提供字体状态和设置函数
+}
+```
+
+#### 2. 字体选择器组件
+
+```typescript
+// font-selector.tsx
+export function FontSelector({ value, onChange }) {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger>
+        <Button>
+          <TypeIcon />
+          <span>{currentFont?.label}</span>
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent>
+        {/* 字体选项列表 */}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+```
+
+#### 3. CSS 字体切换
+
+```css
+/* globals.css */
+.font-merriweather {
+  --font-sans: var(--font-merriweather), 'Merriweather', ...;
+}
+.font-inter {
+  --font-sans: var(--font-inter), 'Inter', ...;
+}
+```
+
+### 添加新字体
+
+要添加新的字体选项，需要以下步骤：
+
+1. **导入字体** 在 `layout.tsx` 中添加字体导入
+2. **更新字体选项** 在 `font-selector.tsx` 中添加新选项
+3. **添加 CSS 类** 在 `globals.css` 中定义对应的字体类
+4. **更新类型定义** 在 `font-selector.tsx` 中更新 `FontFamily` 类型
+
+### 自定义字体配置
+
+```typescript
+// 添加自定义字体示例
+const customFont = localFont({
+  src: './fonts/MyCustomFont.woff2',
+  variable: '--font-custom',
+  weight: '400 700',
+  display: 'swap',
+});
+```
+
 ## 相关资源
 
 - [Next.js 字体优化文档](https://nextjs.org/docs/app/building-your-application/optimizing/fonts)
 - [Google Fonts](https://fonts.google.com/)
 - [Tailwind CSS 字体系统](https://tailwindcss.com/docs/font-family)
 - [Web 字体加载最佳实践](https://web.dev/font-best-practices/)
+- [React Context API](https://react.dev/reference/react/createContext)

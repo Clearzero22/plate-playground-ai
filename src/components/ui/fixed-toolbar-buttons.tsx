@@ -2,6 +2,8 @@
 
 import * as React from 'react';
 
+import { useFont } from '@/hooks/use-font';
+
 import {
   ArrowUpToLineIcon,
   BaselineIcon,
@@ -44,12 +46,14 @@ import { ModeToolbarButton } from './mode-toolbar-button';
 import { MoreToolbarButton } from './more-toolbar-button';
 import { TableToolbarButton } from './table-toolbar-button';
 import { ThemeToggle } from './theme-toggle';
+import { FontSelector } from './font-selector';
 import { ToggleToolbarButton } from './toggle-toolbar-button';
 import { ToolbarGroup } from './toolbar';
 import { TurnIntoToolbarButton } from './turn-into-toolbar-button';
 
 export function FixedToolbarButtons() {
   const readOnly = useEditorReadOnly();
+  const { font, setFont } = useFont();
 
   return (
     <div className="flex w-full">
@@ -163,6 +167,7 @@ export function FixedToolbarButtons() {
       </ToolbarGroup>
 
       <ToolbarGroup>
+        <FontSelector value={font} onChange={setFont} />
         <ThemeToggle />
         <ModeToolbarButton />
       </ToolbarGroup>
