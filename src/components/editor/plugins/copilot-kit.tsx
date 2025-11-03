@@ -31,11 +31,12 @@ export const CopilotKit = [
         },
         onError: () => {
           // Mock the API response. Remove it when you implement the route /api/ai/copilot
-          api.copilot.setBlockSuggestion({
-            text: stripMarkdown(faker.lorem.sentence()),
-          });
+          // api.copilot.setBlockSuggestion({
+          //   text: stripMarkdown(faker.lorem.sentence()),
+          // });
         },
         onFinish: (_, completion) => {
+          console.log('Completion:', completion);
           if (completion === '0') return;
 
           api.copilot.setBlockSuggestion({

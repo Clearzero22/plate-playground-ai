@@ -1,0 +1,1099 @@
+{
+    "ctx": {
+        "children": [
+            {
+                "children": [
+                    {
+                        "text": "Welcome to the Plate Playground!"
+                    }
+                ],
+                "type": "h1",
+                "id": "cr9-kPyDUg"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Experience a modern rich-text editor built with "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "Slate"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "https://slatejs.org",
+                        "id": "xhjyI0qOmK"
+                    },
+                    {
+                        "text": " and "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "React"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "https://reactjs.org",
+                        "id": "8KIX5a1l82"
+                    },
+                    {
+                        "text": ". This playground showcases just a part of Plate's capabilities. "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "Explore the documentation"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs",
+                        "id": "VXPn85Fhu1"
+                    },
+                    {
+                        "text": " to discover more."
+                    }
+                ],
+                "type": "p",
+                "id": "FvFa90EWIe"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Collaborative Editing"
+                    }
+                ],
+                "type": "h2",
+                "id": "uA5T0CvqXm"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Review and refine content seamlessly. Use "
+                    },
+                    {
+                        "children": [
+                            {
+                                "suggestion": true,
+                                "suggestion_playground1": {
+                                    "id": "playground1",
+                                    "createdAt": 1762108954084,
+                                    "type": "insert",
+                                    "userId": "alice"
+                                },
+                                "text": "suggestions"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/suggestion",
+                        "id": "WMTu21jhQt"
+                    },
+                    {
+                        "suggestion": true,
+                        "suggestion_playground1": {
+                            "id": "playground1",
+                            "createdAt": 1762108954084,
+                            "type": "insert",
+                            "userId": "alice"
+                        },
+                        "text": " "
+                    },
+                    {
+                        "suggestion": true,
+                        "suggestion_playground1": {
+                            "id": "playground1",
+                            "createdAt": 1762108954084,
+                            "type": "insert",
+                            "userId": "alice"
+                        },
+                        "text": "like this added text"
+                    },
+                    {
+                        "text": " or to "
+                    },
+                    {
+                        "suggestion": true,
+                        "suggestion_playground2": {
+                            "id": "playground2",
+                            "createdAt": 1762108954084,
+                            "type": "remove",
+                            "userId": "bob"
+                        },
+                        "text": "mark text for removal"
+                    },
+                    {
+                        "text": ". Discuss changes using "
+                    },
+                    {
+                        "children": [
+                            {
+                                "comment": true,
+                                "comment_discussion1": true,
+                                "text": "comments"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/comment",
+                        "id": "bUsPp8dsw6"
+                    },
+                    {
+                        "comment": true,
+                        "comment_discussion1": true,
+                        "text": " on many text segments"
+                    },
+                    {
+                        "text": ". You can even have "
+                    },
+                    {
+                        "comment": true,
+                        "comment_discussion2": true,
+                        "suggestion": true,
+                        "suggestion_playground3": {
+                            "id": "playground3",
+                            "createdAt": 1762108954084,
+                            "type": "insert",
+                            "userId": "charlie"
+                        },
+                        "text": "overlapping"
+                    },
+                    {
+                        "text": " annotations!"
+                    }
+                ],
+                "type": "p",
+                "id": "xOVrLSoTHY"
+            },
+            {
+                "children": [
+                    {
+                        "text": "AI-Powered Editing"
+                    }
+                ],
+                "type": "h2",
+                "id": "e9OFcwe-uQ"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Boost your productivity with integrated "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "AI SDK"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/ai",
+                        "id": "smIEi1-MQ7"
+                    },
+                    {
+                        "text": ". Press "
+                    },
+                    {
+                        "kbd": true,
+                        "text": "⌘+J"
+                    },
+                    {
+                        "text": " or "
+                    },
+                    {
+                        "kbd": true,
+                        "text": "Space"
+                    },
+                    {
+                        "text": " in an empty line to:"
+                    }
+                ],
+                "type": "p",
+                "id": "OkTNOv6fXP"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Generate content (continue writing, summarize, explain)"
+                    }
+                ],
+                "indent": 1,
+                "listStyleType": "disc",
+                "type": "p",
+                "id": "Oi6uIR0V26"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Edit existing text (improve, fix grammar, change tone)"
+                    }
+                ],
+                "indent": 1,
+                "listStyleType": "disc",
+                "type": "p",
+                "id": "F3Mu3LyJqx"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Rich Content Editing"
+                    }
+                ],
+                "type": "h2",
+                "id": "GqBQOe2QyS"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Structure your content with "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "headings"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/heading",
+                        "id": "siPajgKB9L"
+                    },
+                    {
+                        "text": ", "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "lists"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/list",
+                        "id": "ksXcXMKCaf"
+                    },
+                    {
+                        "text": ", and "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "quotes"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/blockquote",
+                        "id": "cL2gkH2him"
+                    },
+                    {
+                        "text": ". Apply "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "marks"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/basic-marks",
+                        "id": "rsSqw94WDI"
+                    },
+                    {
+                        "text": " like "
+                    },
+                    {
+                        "bold": true,
+                        "text": "bold"
+                    },
+                    {
+                        "text": ", "
+                    },
+                    {
+                        "italic": true,
+                        "text": "italic"
+                    },
+                    {
+                        "text": ", "
+                    },
+                    {
+                        "text": "underline",
+                        "underline": true
+                    },
+                    {
+                        "text": ", "
+                    },
+                    {
+                        "strikethrough": true,
+                        "text": "strikethrough"
+                    },
+                    {
+                        "text": ", and "
+                    },
+                    {
+                        "code": true,
+                        "text": "code"
+                    },
+                    {
+                        "text": ". Use "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "autoformatting"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/autoformat",
+                        "id": "7tcojU2SWY"
+                    },
+                    {
+                        "text": " for "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "Markdown"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/markdown",
+                        "id": "zG_uVYQiqi"
+                    },
+                    {
+                        "text": "-like shortcuts (e.g., "
+                    },
+                    {
+                        "kbd": true,
+                        "text": "* "
+                    },
+                    {
+                        "text": " for lists, "
+                    },
+                    {
+                        "kbd": true,
+                        "text": "# "
+                    },
+                    {
+                        "text": " for H1)."
+                    }
+                ],
+                "type": "p",
+                "id": "c8gWw6yI_y"
+            },
+            {
+                "children": [
+                    {
+                        "children": [
+                            {
+                                "text": "Blockquotes are great for highlighting important information."
+                            }
+                        ],
+                        "type": "p",
+                        "id": "jRS4Pv9o5y"
+                    }
+                ],
+                "type": "blockquote",
+                "id": "NkkgOZU71E"
+            },
+            {
+                "children": [
+                    {
+                        "children": [
+                            {
+                                "text": "function hello() {"
+                            }
+                        ],
+                        "type": "code_line",
+                        "id": "K5UXUdtUk3"
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "  console.info('Code blocks are supported!');"
+                            }
+                        ],
+                        "type": "code_line",
+                        "id": "-wZSJo8f_7"
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "}"
+                            }
+                        ],
+                        "type": "code_line",
+                        "id": "hBrjXtPKc5"
+                    }
+                ],
+                "lang": "javascript",
+                "type": "code_block",
+                "id": "IVDs8ZFax9"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Create "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "links"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/link",
+                        "id": "YNvRu0EhG6"
+                    },
+                    {
+                        "text": ", "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "@mention"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/mention",
+                        "id": "xxSSxt8v8N"
+                    },
+                    {
+                        "text": " users like "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": ""
+                            }
+                        ],
+                        "type": "mention",
+                        "value": "Alice",
+                        "id": "KyJ6dRuctx"
+                    },
+                    {
+                        "text": ", or insert "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "emojis"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/emoji",
+                        "id": "iyOm-IKjf1"
+                    },
+                    {
+                        "text": " ✨. Use the "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "slash command"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/slash-command",
+                        "id": "ocQBawbgmS"
+                    },
+                    {
+                        "text": " (/) for quick access to elements."
+                    }
+                ],
+                "type": "p",
+                "id": "fH2qR2qcmy"
+            },
+            {
+                "children": [
+                    {
+                        "text": "How Plate Compares"
+                    }
+                ],
+                "type": "h3",
+                "id": "9csM6TnaZM"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Plate offers many features out-of-the-box as free, open-source plugins."
+                    }
+                ],
+                "type": "p",
+                "id": "RTyqh7n5_J"
+            },
+            {
+                "children": [
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "bold": true,
+                                                "text": "Feature"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "4SLFATn82M"
+                                    }
+                                ],
+                                "type": "th",
+                                "id": "VD-8x8Mj6Q"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "bold": true,
+                                                "text": "Plate (Free & OSS)"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "ueaixBlf7c"
+                                    }
+                                ],
+                                "type": "th",
+                                "id": "zdOIFqBObM"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "bold": true,
+                                                "text": "Tiptap"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "VQ1E91mYd6"
+                                    }
+                                ],
+                                "type": "th",
+                                "id": "-Ce80uBWqx"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "oT7PD6dgyb"
+                    },
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "AI"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "OIu8dYcmtQ"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "k_HPdfIvqU"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "attributes": {
+                                            "align": "center"
+                                        },
+                                        "children": [
+                                            {
+                                                "text": "✅"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "7U0FxO8MJV"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "r4NkVPQYK-"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Paid Extension"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "gBSMdhddW1"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "43njdd7A9l"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "fFKgzuhHhK"
+                    },
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Comments"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "6urUqPTt5W"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "T4VQ63Y_yF"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "attributes": {
+                                            "align": "center"
+                                        },
+                                        "children": [
+                                            {
+                                                "text": "✅"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "iEPDYJOgBB"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "uQ31iRqVsC"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Paid Extension"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "wMeCzUz1-F"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "8GuTqVVqI-"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "v_r4fCOltN"
+                    },
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Suggestions"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "HUlq1UMJ0y"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "CfnWug4iJK"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "attributes": {
+                                            "align": "center"
+                                        },
+                                        "children": [
+                                            {
+                                                "text": "✅"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "wBC8P5A1t7"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "8QOI-pcrKJ"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Paid (Comments Pro)"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "3DKx5c9mtM"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "xCIsXOjMFt"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "okZB8l4usu"
+                    },
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Emoji Picker"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "rXq4N3JcF5"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "KWzi5JTn6L"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "attributes": {
+                                            "align": "center"
+                                        },
+                                        "children": [
+                                            {
+                                                "text": "✅"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "pxOcBBiiC-"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "sTUrG2O6Su"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Paid Extension"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "qTfe4c-yFC"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "Kswz0J99XV"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "KZji1j2iZ6"
+                    },
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Table of Contents"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "zZ061E-A6N"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "I02u8Yaa8L"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "attributes": {
+                                            "align": "center"
+                                        },
+                                        "children": [
+                                            {
+                                                "text": "✅"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "YXH0oy088M"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "t1v17NuzX1"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Paid Extension"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "GPJQDXrJO6"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "lAtBJsUAjS"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "6YgEOi8pvj"
+                    },
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Drag Handle"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "axYe9vgn4C"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "gwwF8Rs4WO"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "attributes": {
+                                            "align": "center"
+                                        },
+                                        "children": [
+                                            {
+                                                "text": "✅"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "6Q8_VhexSM"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "zd6Y_U1AMz"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Paid Extension"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "BG_6FdMj7m"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "F9UA-EpcVa"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "QvlqjBLCXX"
+                    },
+                    {
+                        "children": [
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Collaboration (Yjs)"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "4alOkMSp3i"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "oRuWMI7DSY"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "attributes": {
+                                            "align": "center"
+                                        },
+                                        "children": [
+                                            {
+                                                "text": "✅"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "Jv9_aNHs88"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "JascHf0v86"
+                            },
+                            {
+                                "children": [
+                                    {
+                                        "children": [
+                                            {
+                                                "text": "Hocuspocus (OSS/Paid)"
+                                            }
+                                        ],
+                                        "type": "p",
+                                        "id": "CKDbXnwd6j"
+                                    }
+                                ],
+                                "type": "td",
+                                "id": "0e8oSpQn5z"
+                            }
+                        ],
+                        "type": "tr",
+                        "id": "JSJgCcCgku"
+                    }
+                ],
+                "type": "table",
+                "id": "rmtgfqOl5F"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Images and Media"
+                    }
+                ],
+                "type": "h3",
+                "id": "yp9560YGkq"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Embed rich media like images directly in your content. Supports "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "Media uploads"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/media",
+                        "id": "ifU5iO9J1q"
+                    },
+                    {
+                        "text": " and "
+                    },
+                    {
+                        "children": [
+                            {
+                                "text": "drag & drop"
+                            }
+                        ],
+                        "type": "a",
+                        "url": "/docs/dnd",
+                        "id": "vyUfdvGx3p"
+                    },
+                    {
+                        "text": " for a smooth experience."
+                    }
+                ],
+                "type": "p",
+                "id": "XTyH-LEl7u"
+            },
+            {
+                "attributes": {
+                    "align": "center"
+                },
+                "caption": [
+                    {
+                        "children": [
+                            {
+                                "text": "Images with captions provide context."
+                            }
+                        ],
+                        "type": "p"
+                    }
+                ],
+                "children": [
+                    {
+                        "text": ""
+                    }
+                ],
+                "type": "img",
+                "url": "https://images.unsplash.com/photo-1712688930249-98e1963af7bd?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                "width": "75%",
+                "id": "PBufJc4nbY"
+            },
+            {
+                "children": [
+                    {
+                        "text": ""
+                    }
+                ],
+                "isUpload": true,
+                "name": "sample.pdf",
+                "type": "file",
+                "url": "https://s26.q4cdn.com/900411403/files/doc_downloads/test.pdf",
+                "id": "fKIq6How1o"
+            },
+            {
+                "children": [
+                    {
+                        "text": ""
+                    }
+                ],
+                "type": "audio",
+                "url": "https://samplelib.com/lib/preview/mp3/sample-3s.mp3",
+                "id": "7aaDhNKVUR"
+            },
+            {
+                "children": [
+                    {
+                        "text": "Table of Contents"
+                    }
+                ],
+                "type": "h3",
+                "id": "LijuiDJ6pi"
+            },
+            {
+                "children": [
+                    {
+                        "text": "/單位黨委"
+                    }
+                ],
+                "type": "p",
+                "id": "Bwh-pPCf-i"
+            }
+        ],
+        "selection": {
+            "anchor": {
+                "path": [
+                    22,
+                    0
+                ],
+                "offset": 0
+            },
+            "focus": {
+                "path": [
+                    22,
+                    0
+                ],
+                "offset": 5
+            }
+        },
+        "toolName": "comment"
+    },
+    "id": "editor",
+    "messages": [
+        {
+            "parts": [
+                {
+                    "type": "text",
+                    "text": "Please comment on the following content and provide reasonable and meaningful feedback."
+                }
+            ],
+            "id": "p9I3wKV8yJvBh63H",
+            "role": "user"
+        }
+    ],
+    "trigger": "submit-message"
+}

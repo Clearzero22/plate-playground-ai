@@ -1,0 +1,1423 @@
+{
+  "ctx": {
+    "children": [
+      {
+        "children": [
+          {
+            "text": "Welcome to the Plate Playground!"
+          }
+        ],
+        "type": "h1",
+        "id": "P1Krep-Rn8"
+      },
+      {
+        "children": [
+          {
+            "text": "Experience a modern rich-text editor built with "
+          },
+          {
+            "children": [
+              {
+                "text": "Slate"
+              }
+            ],
+            "type": "a",
+            "url": "https://slatejs.org",
+            "id": "N5RajO88yf"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "children": [
+              {
+                "text": "React"
+              }
+            ],
+            "type": "a",
+            "url": "https://reactjs.org",
+            "id": "0jbMiiBl7g"
+          },
+          {
+            "text": ". This playground showcases just a part of Plate's capabilities. "
+          },
+          {
+            "children": [
+              {
+                "text": "Explore the documentation"
+              }
+            ],
+            "type": "a",
+            "url": "/docs",
+            "id": "0LUTvAA5Lb"
+          },
+          {
+            "text": " to discover more."
+          }
+        ],
+        "type": "p",
+        "id": "VlBZkNkmxh"
+      },
+      {
+        "children": [
+          {
+            "text": "Collaborative Editing"
+          }
+        ],
+        "type": "h2",
+        "id": "7g_KRdMNcr"
+      },
+      {
+        "children": [
+          {
+            "text": "Review and refine content seamlessly. Use "
+          },
+          {
+            "children": [
+              {
+                "suggestion": true,
+                "suggestion_playground1": {
+                  "id": "playground1",
+                  "createdAt": 1762132216178,
+                  "type": "insert",
+                  "userId": "alice"
+                },
+                "text": "suggestions"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/suggestion",
+            "id": "tG6aWgfHXY"
+          },
+          {
+            "suggestion": true,
+            "suggestion_playground1": {
+              "id": "playground1",
+              "createdAt": 1762132216178,
+              "type": "insert",
+              "userId": "alice"
+            },
+            "text": " "
+          },
+          {
+            "suggestion": true,
+            "suggestion_playground1": {
+              "id": "playground1",
+              "createdAt": 1762132216178,
+              "type": "insert",
+              "userId": "alice"
+            },
+            "text": "like this added text"
+          },
+          {
+            "text": " or to "
+          },
+          {
+            "suggestion": true,
+            "suggestion_playground2": {
+              "id": "playground2",
+              "createdAt": 1762132216178,
+              "type": "remove",
+              "userId": "bob"
+            },
+            "text": "mark text for removal"
+          },
+          {
+            "text": ". Discuss changes using "
+          },
+          {
+            "children": [
+              {
+                "comment": true,
+                "comment_discussion1": true,
+                "text": "comments"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/comment",
+            "id": "wxwK5H2Mrh"
+          },
+          {
+            "comment": true,
+            "comment_discussion1": true,
+            "text": " on many text segments"
+          },
+          {
+            "text": ". You can even have "
+          },
+          {
+            "comment": true,
+            "comment_discussion2": true,
+            "suggestion": true,
+            "suggestion_playground3": {
+              "id": "playground3",
+              "createdAt": 1762132216178,
+              "type": "insert",
+              "userId": "charlie"
+            },
+            "text": "overlapping"
+          },
+          {
+            "text": " annotations!"
+          }
+        ],
+        "type": "p",
+        "id": "LWMalhmozm"
+      },
+      {
+        "children": [
+          {
+            "text": "AI-Powered Editing"
+          }
+        ],
+        "type": "h2",
+        "id": "z2f4wkxgE4"
+      },
+      {
+        "children": [
+          {
+            "text": "Boost your productivity with integrated "
+          },
+          {
+            "children": [
+              {
+                "text": "AI SDK"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/ai",
+            "id": "SuT0j4I9pz"
+          },
+          {
+            "text": ". Press "
+          },
+          {
+            "kbd": true,
+            "text": "⌘+J"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "kbd": true,
+            "text": "Space"
+          },
+          {
+            "text": " in an empty line to:"
+          }
+        ],
+        "type": "p",
+        "id": "GpvpKFSsAV"
+      },
+      {
+        "children": [
+          {
+            "text": "Generate content (continue writing, summarize, explain)"
+          }
+        ],
+        "indent": 1,
+        "listStyleType": "disc",
+        "type": "p",
+        "id": "NSDffloC4F"
+      },
+      {
+        "children": [
+          {
+            "text": "Edit existing text (improve, fix grammar, change tone)"
+          }
+        ],
+        "indent": 1,
+        "listStyleType": "disc",
+        "type": "p",
+        "id": "QaTUsF1IoO"
+      },
+      {
+        "children": [
+          {
+            "text": "Rich Content Editing"
+          }
+        ],
+        "type": "h2",
+        "id": "JFEFZBE1Nb"
+      },
+      {
+        "children": [
+          {
+            "text": "Structure your content with "
+          },
+          {
+            "children": [
+              {
+                "text": "headings"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/heading",
+            "id": "aMZu4_JOj2"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "children": [
+              {
+                "text": "lists"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/list",
+            "id": "DW0fsVPx2M"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "children": [
+              {
+                "text": "quotes"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/blockquote",
+            "id": "tcVHwYFeQg"
+          },
+          {
+            "text": ". Apply "
+          },
+          {
+            "children": [
+              {
+                "text": "marks"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/basic-marks",
+            "id": "TbpsDqL6ES"
+          },
+          {
+            "text": " like "
+          },
+          {
+            "bold": true,
+            "text": "bold"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "italic": true,
+            "text": "italic"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "underline",
+            "underline": true
+          },
+          {
+            "text": ", "
+          },
+          {
+            "strikethrough": true,
+            "text": "strikethrough"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "code": true,
+            "text": "code"
+          },
+          {
+            "text": ". Use "
+          },
+          {
+            "children": [
+              {
+                "text": "autoformatting"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/autoformat",
+            "id": "VbnF-t2S5s"
+          },
+          {
+            "text": " for "
+          },
+          {
+            "children": [
+              {
+                "text": "Markdown"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/markdown",
+            "id": "8cihcJCfmZ"
+          },
+          {
+            "text": "-like shortcuts (e.g., "
+          },
+          {
+            "kbd": true,
+            "text": "* "
+          },
+          {
+            "text": " for lists, "
+          },
+          {
+            "kbd": true,
+            "text": "# "
+          },
+          {
+            "text": " for H1)."
+          }
+        ],
+        "type": "p",
+        "id": "IkN2ijkxLB"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "text": "Blockquotes are great for highlighting important information."
+              }
+            ],
+            "type": "p",
+            "id": "BGWevgS8nN"
+          }
+        ],
+        "type": "blockquote",
+        "id": "JW-AsdCehd"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "text": "function hello() {"
+              }
+            ],
+            "type": "code_line",
+            "id": "4QE-7yq2QK"
+          },
+          {
+            "children": [
+              {
+                "text": "  console.info('Code blocks are supported!');"
+              }
+            ],
+            "type": "code_line",
+            "id": "yfwaNCUrM5"
+          },
+          {
+            "children": [
+              {
+                "text": "}"
+              }
+            ],
+            "type": "code_line",
+            "id": "vtIPqh3Api"
+          }
+        ],
+        "lang": "javascript",
+        "type": "code_block",
+        "id": "5DAjA4Yz0T"
+      },
+      {
+        "children": [
+          {
+            "text": "Create "
+          },
+          {
+            "children": [
+              {
+                "text": "links"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/link",
+            "id": "gK3Q52hPNW"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "children": [
+              {
+                "text": "@mention"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/mention",
+            "id": "FboXLjn63b"
+          },
+          {
+            "text": " users like "
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "mention",
+            "value": "Alice",
+            "id": "U89tooHMC_"
+          },
+          {
+            "text": ", or insert "
+          },
+          {
+            "children": [
+              {
+                "text": "emojis"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/emoji",
+            "id": "M7LAk7h_n3"
+          },
+          {
+            "text": " ✨. Use the "
+          },
+          {
+            "children": [
+              {
+                "text": "slash command"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/slash-command",
+            "id": "Aizz5OEge8"
+          },
+          {
+            "text": " (/) for quick access to elements."
+          }
+        ],
+        "type": "p",
+        "id": "bOCzTNEVT3"
+      },
+      {
+        "children": [
+          {
+            "text": "How Plate Compares"
+          }
+        ],
+        "type": "h3",
+        "id": "9_ZmOvyNrN"
+      },
+      {
+        "children": [
+          {
+            "text": "Plate offers many features out-of-the-box as free, open-source plugins."
+          }
+        ],
+        "type": "p",
+        "id": "8pFiZIaXIa"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Feature"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "xjYQ5FmAW9"
+                  }
+                ],
+                "type": "th",
+                "id": "C1ERMW5Pu8"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Plate (Free & OSS)"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "EqkcJ6wNwG"
+                  }
+                ],
+                "type": "th",
+                "id": "5mRnKEP2DA"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Tiptap"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "Obbr-XSNaM"
+                  }
+                ],
+                "type": "th",
+                "id": "KFeyOESbjO"
+              }
+            ],
+            "type": "tr",
+            "id": "h4HJSG78WJ"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "AI"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "EkVaJdYOfn"
+                  }
+                ],
+                "type": "td",
+                "id": "aQmUh5-Df0"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "text": "✅"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "VWjhDltjiu"
+                  }
+                ],
+                "type": "td",
+                "id": "evYr-Bjz8n"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Paid Extension"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "TtfqijyCft"
+                  }
+                ],
+                "type": "td",
+                "id": "-yCvLQIbZr"
+              }
+            ],
+            "type": "tr",
+            "id": "ObMy4R2z0p"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Comments"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "cUVDi8lEcK"
+                  }
+                ],
+                "type": "td",
+                "id": "26gi2w9bmO"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "text": "✅"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "rVgmSOFmbt"
+                  }
+                ],
+                "type": "td",
+                "id": "cjqqhTsPdQ"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Paid Extension"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "KtQ1PQVbxC"
+                  }
+                ],
+                "type": "td",
+                "id": "YU5hZ5CxZU"
+              }
+            ],
+            "type": "tr",
+            "id": "rIekccIH_T"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Suggestions"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "5Z-B-jaiue"
+                  }
+                ],
+                "type": "td",
+                "id": "mx1trLreyq"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "text": "✅"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "VZcijzDE5S"
+                  }
+                ],
+                "type": "td",
+                "id": "rWAjQGTKuI"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Paid (Comments Pro)"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "c-mS7ztLOo"
+                  }
+                ],
+                "type": "td",
+                "id": "kv9svVYwED"
+              }
+            ],
+            "type": "tr",
+            "id": "_rKSdA0M8O"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Emoji Picker"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "kI6BM5KoL2"
+                  }
+                ],
+                "type": "td",
+                "id": "w4n4UqHmPz"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "text": "✅"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "I3GQTPbHS0"
+                  }
+                ],
+                "type": "td",
+                "id": "H4sPQx__BL"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Paid Extension"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "tjorR725v4"
+                  }
+                ],
+                "type": "td",
+                "id": "cUQhqJ2shJ"
+              }
+            ],
+            "type": "tr",
+            "id": "3HIcd5XN8h"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Table of Contents"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "OLInubg42h"
+                  }
+                ],
+                "type": "td",
+                "id": "TPeglwbc1z"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "text": "✅"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "OHiTYPUhfo"
+                  }
+                ],
+                "type": "td",
+                "id": "GEV060yal8"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Paid Extension"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "p0QzAdugCj"
+                  }
+                ],
+                "type": "td",
+                "id": "PK3-uny5eR"
+              }
+            ],
+            "type": "tr",
+            "id": "ZTvC1__B8_"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Drag Handle"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "JxPx5QLFyc"
+                  }
+                ],
+                "type": "td",
+                "id": "mmtERQRuO6"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "text": "✅"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "e1-c1BhkDI"
+                  }
+                ],
+                "type": "td",
+                "id": "yyETLqBWTw"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Paid Extension"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "8jw0JtS1Le"
+                  }
+                ],
+                "type": "td",
+                "id": "HSM_kMvlc6"
+              }
+            ],
+            "type": "tr",
+            "id": "Mw6ZxFqSqC"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Collaboration (Yjs)"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "FPfYzk_o6-"
+                  }
+                ],
+                "type": "td",
+                "id": "qSpsYNaYZU"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "text": "✅"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "Z-CBilzqtj"
+                  }
+                ],
+                "type": "td",
+                "id": "X1-n6k7cNV"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Hocuspocus (OSS/Paid)"
+                      }
+                    ],
+                    "type": "p",
+                    "id": "4FBM6rtIUA"
+                  }
+                ],
+                "type": "td",
+                "id": "TRQCC6kHoW"
+              }
+            ],
+            "type": "tr",
+            "id": "gRQjZdN7cd"
+          }
+        ],
+        "type": "table",
+        "id": "2cEpcwIAGP"
+      },
+      {
+        "children": [
+          {
+            "text": "Images and Media"
+          }
+        ],
+        "type": "h3",
+        "id": "h4NJLV9SFp"
+      },
+      {
+        "children": [
+          {
+            "text": "Embed rich media like images directly in your content. Supports "
+          },
+          {
+            "children": [
+              {
+                "text": "Media uploads"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/media",
+            "id": "OsgwH6lkmy"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "children": [
+              {
+                "text": "drag & drop"
+              }
+            ],
+            "type": "a",
+            "url": "/docs/dnd",
+            "id": "bris1cUG-a"
+          },
+          {
+            "text": " for a smooth experience."
+          }
+        ],
+        "type": "p",
+        "id": "FW4faZSRAi"
+      },
+      {
+        "attributes": {
+          "align": "center"
+        },
+        "caption": [
+          {
+            "children": [
+              {
+                "text": "Images with captions provide context."
+              }
+            ],
+            "type": "p"
+          }
+        ],
+        "children": [
+          {
+            "text": ""
+          }
+        ],
+        "type": "img",
+        "url": "https://images.unsplash.com/photo-1712688930249-98e1963af7bd?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "width": "75%",
+        "id": "_9AFw32ejx"
+      },
+      {
+        "children": [
+          {
+            "text": ""
+          }
+        ],
+        "isUpload": true,
+        "name": "sample.pdf",
+        "type": "file",
+        "url": "https://s26.q4cdn.com/900411403/files/doc_downloads/test.pdf",
+        "id": "zbWyv4AL2R"
+      },
+      {
+        "children": [
+          {
+            "text": ""
+          }
+        ],
+        "type": "audio",
+        "url": "https://samplelib.com/lib/preview/mp3/sample-3s.mp3",
+        "id": "Cpv5VIc27B"
+      },
+      {
+        "children": [
+          {
+            "text": "Table of Contents"
+          }
+        ],
+        "type": "h3",
+        "id": "3_gZAUoQTn"
+      },
+      {
+        "children": [
+          {
+            "text": ""
+          }
+        ],
+        "type": "toc",
+        "id": "h5ByipdaEq"
+      },
+      {
+        "children": [
+          {
+            "text": "I notice you've asked me to generate an MDX sample, but there's no background data provided for me to reference. Since I can only use the provided background data and selections as input, I'll create a basic MDX sample based on common patterns:"
+          }
+        ],
+        "type": "p",
+        "id": "2-7FmA4tvn"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "text": "<column_group>"
+              }
+            ],
+            "type": "code_line",
+            "id": "TiJkn_D3H-"
+          },
+          {
+            "children": [
+              {
+                "text": "<column>"
+              }
+            ],
+            "type": "code_line",
+            "id": "CU0gmll627"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "oEboNQUBr2"
+          },
+          {
+            "children": [
+              {
+                "text": "# Welcome to MDX"
+              }
+            ],
+            "type": "code_line",
+            "id": "rivstcFksP"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "wy-ADI_HmS"
+          },
+          {
+            "children": [
+              {
+                "text": "MDX allows you to **write JSX** in your Markdown documents."
+              }
+            ],
+            "type": "code_line",
+            "id": "ciXN3hZRAh"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "N1d59KnUKS"
+          },
+          {
+            "children": [
+              {
+                "text": "## Key Features"
+              }
+            ],
+            "type": "code_line",
+            "id": "7BRVKJCll2"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "qMM3OruTJM"
+          },
+          {
+            "children": [
+              {
+                "text": "- Use React components directly in Markdown"
+              }
+            ],
+            "type": "code_line",
+            "id": "WfP42-Cyfx"
+          },
+          {
+            "children": [
+              {
+                "text": "- Embed interactive elements"
+              }
+            ],
+            "type": "code_line",
+            "id": "eyEfIlXvaU"
+          },
+          {
+            "children": [
+              {
+                "text": "- Maintain clean, readable content"
+              }
+            ],
+            "type": "code_line",
+            "id": "8SaJbdff4S"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "rDH3LpK0vs"
+          },
+          {
+            "children": [
+              {
+                "text": "</column>"
+              }
+            ],
+            "type": "code_line",
+            "id": "Jb8Ms_susE"
+          },
+          {
+            "children": [
+              {
+                "text": "<column>"
+              }
+            ],
+            "type": "code_line",
+            "id": "nVdzuzI8Te"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "oBk7etwEYZ"
+          },
+          {
+            "children": [
+              {
+                "text": "## Getting Started"
+              }
+            ],
+            "type": "code_line",
+            "id": "xhQ4-OI61N"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "knDblLiHLh"
+          },
+          {
+            "children": [
+              {
+                "text": "Here's a simple example:"
+              }
+            ],
+            "type": "code_line",
+            "id": "BEnbxJbIOv"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "code_line",
+            "id": "Wfxv_MUhyK"
+          },
+          {
+            "children": [
+              {
+                "text": "```jsx"
+              }
+            ],
+            "type": "code_line",
+            "id": "y57J7tblxv"
+          },
+          {
+            "children": [
+              {
+                "text": "function Counter() {"
+              }
+            ],
+            "type": "code_line",
+            "id": "_cAjxDY3JH"
+          },
+          {
+            "children": [
+              {
+                "text": "  const [count, setCount] = useState(0)"
+              }
+            ],
+            "type": "code_line",
+            "id": "4LdOAoCQ4O"
+          },
+          {
+            "children": [
+              {
+                "text": "  return ("
+              }
+            ],
+            "type": "code_line",
+            "id": "7cJT1lOq4a"
+          },
+          {
+            "children": [
+              {
+                "text": "    <button onClick={() => setCount(count + 1)}>"
+              }
+            ],
+            "type": "code_line",
+            "id": "c-XBDByUDY"
+          },
+          {
+            "children": [
+              {
+                "text": "      Count: {count}"
+              }
+            ],
+            "type": "code_line",
+            "id": "a0wxrmsLwG"
+          },
+          {
+            "children": [
+              {
+                "text": "    </button>"
+              }
+            ],
+            "type": "code_line",
+            "id": "jnyOXkCwtz"
+          },
+          {
+            "children": [
+              {
+                "text": "  )"
+              }
+            ],
+            "type": "code_line",
+            "id": "aFHCsgIitV"
+          },
+          {
+            "children": [
+              {
+                "text": "}"
+              }
+            ],
+            "type": "code_line",
+            "id": "QNDP2RwLxF"
+          }
+        ],
+        "lang": "mdx",
+        "type": "code_block",
+        "id": "oWH_AE5-Hb"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Tip"
+              },
+              {
+                "text": ": MDX files use the "
+              },
+              {
+                "code": true,
+                "text": ".mdx"
+              },
+              {
+                "text": " extension and can be processed by various static site generators."
+              }
+            ],
+            "type": "p",
+            "id": "X4rItZFjyS"
+          }
+        ],
+        "type": "callout",
+        "id": "mqnhB63gW-"
+      },
+      {
+        "children": [
+          {
+            "text": "</column>\n</column_group>\n```"
+          }
+        ],
+        "type": "p",
+        "id": "7DGo0_w2uq"
+      },
+      {
+        "children": [
+          {
+            "text": "This sample demonstrates common MDX features including columns, callouts, and JSX component embedding."
+          }
+        ],
+        "type": "p",
+        "id": "0Sg9EIT1Oj"
+      },
+      {
+        "children": [
+          {
+            "text": ""
+          }
+        ],
+        "type": "p",
+        "id": "R_d_NCj0Tp"
+      }
+    ],
+    "selection": {
+      "anchor": {
+        "path": [28, 0],
+        "offset": 0
+      },
+      "focus": {
+        "path": [28, 0],
+        "offset": 0
+      }
+    },
+    "toolName": null
+  },
+  "id": "editor",
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "what can you do?"
+        }
+      ],
+      "id": "xh2fCkxfiuhURNEO",
+      "role": "user"
+    }
+  ],
+  "trigger": "submit-message"
+}

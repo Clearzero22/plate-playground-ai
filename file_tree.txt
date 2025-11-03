@@ -1,0 +1,249 @@
+.
+├── .claude
+│   └── settings.local.json
+├── components.json
+├── docs
+│   ├── deepseek-integration.md
+│   ├── font-customization.md
+│   ├── hooks-reference.md
+│   ├── PROJECT_ARCHITECTURE.md
+│   └── ui-components-reference.md
+├── .env.example
+├── .env.local
+├── eslint.config.mjs
+├── file_tree.txt
+├── generate_tree.sh
+├── .github
+│   └── workflows
+│       └── build.yml
+├── .gitignore
+├── LICENSE
+├── .mcp.json
+├── next.config.ts
+├── next-env.d.ts
+├── package.json
+├── pnpm-lock.yaml
+├── postcss.config.mjs
+├── prettier.config.mjs
+├── .prettierignore
+├── README.md
+├── src
+│   ├── app
+│   │   ├── api
+│   │   │   ├── ai
+│   │   │   │   ├── command
+│   │   │   │   │   ├── deepseek.md
+│   │   │   │   │   ├── prompts.ts
+│   │   │   │   │   ├── route.ts
+│   │   │   │   │   └── utils.ts
+│   │   │   │   └── copilot
+│   │   │   │       └── route.ts
+│   │   │   └── uploadthing
+│   │   │       └── route.ts
+│   │   ├── editor
+│   │   │   └── page.tsx
+│   │   ├── favicon.ico
+│   │   ├── fonts
+│   │   │   ├── GeistMonoVF.woff
+│   │   │   └── GeistVF.woff
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components
+│   │   ├── editor
+│   │   │   ├── editor-base-kit.tsx
+│   │   │   ├── editor-kit.tsx
+│   │   │   ├── plate-editor.tsx
+│   │   │   ├── plate-types.ts
+│   │   │   ├── plugins
+│   │   │   │   ├── ai-kit.tsx
+│   │   │   │   ├── align-base-kit.tsx
+│   │   │   │   ├── align-kit.tsx
+│   │   │   │   ├── autoformat-kit.tsx
+│   │   │   │   ├── basic-blocks-base-kit.tsx
+│   │   │   │   ├── basic-blocks-kit.tsx
+│   │   │   │   ├── basic-marks-base-kit.tsx
+│   │   │   │   ├── basic-marks-kit.tsx
+│   │   │   │   ├── basic-nodes-kit.tsx
+│   │   │   │   ├── block-menu-kit.tsx
+│   │   │   │   ├── block-placeholder-kit.tsx
+│   │   │   │   ├── block-selection-kit.tsx
+│   │   │   │   ├── callout-base-kit.tsx
+│   │   │   │   ├── callout-kit.tsx
+│   │   │   │   ├── code-block-base-kit.tsx
+│   │   │   │   ├── code-block-kit.tsx
+│   │   │   │   ├── column-base-kit.tsx
+│   │   │   │   ├── column-kit.tsx
+│   │   │   │   ├── comment-base-kit.tsx
+│   │   │   │   ├── comment-kit.tsx
+│   │   │   │   ├── copilot-kit.tsx
+│   │   │   │   ├── cursor-overlay-kit.tsx
+│   │   │   │   ├── date-base-kit.tsx
+│   │   │   │   ├── date-kit.tsx
+│   │   │   │   ├── discussion-kit.tsx
+│   │   │   │   ├── dnd-kit.tsx
+│   │   │   │   ├── docx-kit.tsx
+│   │   │   │   ├── emoji-kit.tsx
+│   │   │   │   ├── exit-break-kit.tsx
+│   │   │   │   ├── fixed-toolbar-kit.tsx
+│   │   │   │   ├── floating-toolbar-kit.tsx
+│   │   │   │   ├── font-base-kit.tsx
+│   │   │   │   ├── font-kit.tsx
+│   │   │   │   ├── indent-base-kit.tsx
+│   │   │   │   ├── indent-kit.tsx
+│   │   │   │   ├── line-height-base-kit.tsx
+│   │   │   │   ├── line-height-kit.tsx
+│   │   │   │   ├── link-base-kit.tsx
+│   │   │   │   ├── link-kit.tsx
+│   │   │   │   ├── list-base-kit.tsx
+│   │   │   │   ├── list-kit.tsx
+│   │   │   │   ├── markdown-kit.tsx
+│   │   │   │   ├── math-base-kit.tsx
+│   │   │   │   ├── math-kit.tsx
+│   │   │   │   ├── media-base-kit.tsx
+│   │   │   │   ├── media-kit.tsx
+│   │   │   │   ├── mention-base-kit.tsx
+│   │   │   │   ├── mention-kit.tsx
+│   │   │   │   ├── slash-kit.tsx
+│   │   │   │   ├── suggestion-base-kit.tsx
+│   │   │   │   ├── suggestion-kit.tsx
+│   │   │   │   ├── table-base-kit.tsx
+│   │   │   │   ├── table-kit.tsx
+│   │   │   │   ├── toc-base-kit.tsx
+│   │   │   │   ├── toc-kit.tsx
+│   │   │   │   ├── toggle-base-kit.tsx
+│   │   │   │   └── toggle-kit.tsx
+│   │   │   ├── settings-dialog.tsx
+│   │   │   ├── transforms.ts
+│   │   │   └── use-chat.ts
+│   │   └── ui
+│   │       ├── ai-chat-editor.tsx
+│   │       ├── ai-menu.tsx
+│   │       ├── ai-node.tsx
+│   │       ├── ai-toolbar-button.tsx
+│   │       ├── alert-dialog.tsx
+│   │       ├── align-toolbar-button.tsx
+│   │       ├── avatar.tsx
+│   │       ├── block-context-menu.tsx
+│   │       ├── block-discussion.tsx
+│   │       ├── block-draggable.tsx
+│   │       ├── block-list-static.tsx
+│   │       ├── block-list.tsx
+│   │       ├── blockquote-node-static.tsx
+│   │       ├── blockquote-node.tsx
+│   │       ├── block-selection.tsx
+│   │       ├── block-suggestion.tsx
+│   │       ├── button.tsx
+│   │       ├── calendar.tsx
+│   │       ├── callout-node-static.tsx
+│   │       ├── callout-node.tsx
+│   │       ├── caption.tsx
+│   │       ├── checkbox.tsx
+│   │       ├── code-block-node-static.tsx
+│   │       ├── code-block-node.tsx
+│   │       ├── code-node-static.tsx
+│   │       ├── code-node.tsx
+│   │       ├── column-node-static.tsx
+│   │       ├── column-node.tsx
+│   │       ├── command.tsx
+│   │       ├── comment-node-static.tsx
+│   │       ├── comment-node.tsx
+│   │       ├── comment-toolbar-button.tsx
+│   │       ├── comment.tsx
+│   │       ├── context-menu.tsx
+│   │       ├── cursor-overlay.tsx
+│   │       ├── date-node-static.tsx
+│   │       ├── date-node.tsx
+│   │       ├── dialog.tsx
+│   │       ├── dropdown-menu.tsx
+│   │       ├── editor-static.tsx
+│   │       ├── editor.tsx
+│   │       ├── emoji-node.tsx
+│   │       ├── emoji-toolbar-button.tsx
+│   │       ├── equation-node-static.tsx
+│   │       ├── equation-node.tsx
+│   │       ├── equation-toolbar-button.tsx
+│   │       ├── export-toolbar-button.tsx
+│   │       ├── fixed-toolbar-buttons.tsx
+│   │       ├── fixed-toolbar.tsx
+│   │       ├── floating-toolbar-buttons.tsx
+│   │       ├── floating-toolbar.tsx
+│   │       ├── font-color-toolbar-button.tsx
+│   │       ├── font-selector.tsx
+│   │       ├── font-size-toolbar-button.tsx
+│   │       ├── font-wrapper.tsx
+│   │       ├── ghost-text.tsx
+│   │       ├── heading-node-static.tsx
+│   │       ├── heading-node.tsx
+│   │       ├── highlight-node-static.tsx
+│   │       ├── highlight-node.tsx
+│   │       ├── history-toolbar-button.tsx
+│   │       ├── hr-node-static.tsx
+│   │       ├── hr-node.tsx
+│   │       ├── import-toolbar-button.tsx
+│   │       ├── indent-toolbar-button.tsx
+│   │       ├── inline-combobox.tsx
+│   │       ├── input.tsx
+│   │       ├── insert-toolbar-button.tsx
+│   │       ├── kbd-node-static.tsx
+│   │       ├── kbd-node.tsx
+│   │       ├── line-height-toolbar-button.tsx
+│   │       ├── link-node-static.tsx
+│   │       ├── link-node.tsx
+│   │       ├── link-toolbar-button.tsx
+│   │       ├── link-toolbar.tsx
+│   │       ├── list-toolbar-button.tsx
+│   │       ├── mark-toolbar-button.tsx
+│   │       ├── media-audio-node-static.tsx
+│   │       ├── media-audio-node.tsx
+│   │       ├── media-embed-node.tsx
+│   │       ├── media-file-node-static.tsx
+│   │       ├── media-file-node.tsx
+│   │       ├── media-image-node-static.tsx
+│   │       ├── media-image-node.tsx
+│   │       ├── media-placeholder-node.tsx
+│   │       ├── media-preview-dialog.tsx
+│   │       ├── media-toolbar-button.tsx
+│   │       ├── media-toolbar.tsx
+│   │       ├── media-upload-toast.tsx
+│   │       ├── media-video-node-static.tsx
+│   │       ├── media-video-node.tsx
+│   │       ├── mention-node-static.tsx
+│   │       ├── mention-node.tsx
+│   │       ├── mode-toolbar-button.tsx
+│   │       ├── more-toolbar-button.tsx
+│   │       ├── paragraph-node-static.tsx
+│   │       ├── paragraph-node.tsx
+│   │       ├── popover.tsx
+│   │       ├── resize-handle.tsx
+│   │       ├── separator.tsx
+│   │       ├── slash-node.tsx
+│   │       ├── suggestion-node-static.tsx
+│   │       ├── suggestion-node.tsx
+│   │       ├── suggestion-toolbar-button.tsx
+│   │       ├── table-icons.tsx
+│   │       ├── table-node-static.tsx
+│   │       ├── table-node.tsx
+│   │       ├── table-toolbar-button.tsx
+│   │       ├── theme-toggle.tsx
+│   │       ├── toc-node-static.tsx
+│   │       ├── toc-node.tsx
+│   │       ├── toggle-node-static.tsx
+│   │       ├── toggle-node.tsx
+│   │       ├── toggle-toolbar-button.tsx
+│   │       ├── toolbar.tsx
+│   │       ├── tooltip.tsx
+│   │       └── turn-into-toolbar-button.tsx
+│   ├── hooks
+│   │   ├── use-debounce.ts
+│   │   ├── use-font.tsx
+│   │   ├── use-is-touch-device.ts
+│   │   ├── use-mounted.ts
+│   │   └── use-upload-file.ts
+│   └── lib
+│       ├── markdown-joiner-transform.ts
+│       ├── uploadthing.ts
+│       └── utils.ts
+└── tsconfig.json
+
+20 directories, 227 files
