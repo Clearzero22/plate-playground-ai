@@ -25,9 +25,10 @@ import {
   getEditPrompt,
   getGeneratePrompt,
 } from './prompts';
-import { console } from 'inspector';
 
 export async function POST(req: NextRequest) {
+
+  // 直接使用输出即可不需要倒入多余的包
   console.log('接受请求');
   try {
     const body = await req.json();
@@ -82,6 +83,9 @@ export async function POST(req: NextRequest) {
     const stream = createUIMessageStream<ChatMessage>({
       execute: async ({ writer }) => {
         let toolName = toolNameParam;
+        console.log("toolname")
+        console.log('toolName', toolName);
+        toolName = 'generate';
 
         if (!toolName) {
           const { object: AIToolName } = await generateObject({

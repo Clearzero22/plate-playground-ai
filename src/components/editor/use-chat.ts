@@ -39,6 +39,7 @@ export type ChatMessage = UIMessage<{}, MessageDataPart>;
 export const useChat = () => {
   const editor = useEditorRef();
   const options = usePluginOption(aiChatPlugin, 'chatOptions');
+  console.log('use-chat被执行了');
 
   // remove when you implement the route /api/ai/command
   const abortControllerRef = React.useRef<AbortController | null>(null);
@@ -64,10 +65,14 @@ export const useChat = () => {
           ...bodyOptions,
         };
 
+        console.log('fetch', input, init);
+
         const res = await fetch(input, {
           ...init,
           body: JSON.stringify(body),
         });
+        console.log('res', res);
+         console.log('发送');
 
         if (!res.ok) {
           let sample: 'comment' | 'markdown' | 'mdx' | null = null;
@@ -112,6 +117,8 @@ export const useChat = () => {
       },
     }),
     onData(data) {
+      console.log("这是接受返回值的地方")
+      console.log('data', data);
       if (data.type === 'data-toolName') {
         editor.setOption(AIChatPlugin, 'toolName', data.data);
       }
