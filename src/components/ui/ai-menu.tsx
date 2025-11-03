@@ -62,31 +62,50 @@ import { commentPlugin } from '@/components/editor/plugins/comment-kit';
 
 import { AIChatEditor } from './ai-chat-editor';
 
+/**
+ * AI菜单组件，提供AI对话功能
+ * 包含AI聊天界面、输入处理、状态管理等功能
+ */
 export function AIMenu() {
+  // 从编辑器插件中获取API和编辑器实例
   const { api, editor } = useEditorPlugin(AIChatPlugin);
+  // 获取当前AI模式（如chat、insert等）
   const mode = usePluginOption(AIChatPlugin, 'mode');
+  // 获取当前工具名称（如generate、edit、comment等）
   const toolName = usePluginOption(AIChatPlugin, 'toolName');
 
+  // 获取流式传输状态
   const streaming = usePluginOption(AIChatPlugin, 'streaming');
+  // 检查是否有文本被选中
   const isSelecting = useIsSelecting();
+  // 检查焦点是否在最后
   const isFocusedLast = useFocusedLast();
+  // 控制菜单是否打开，需要焦点在最后位置
   const open = usePluginOption(AIChatPlugin, 'open') && isFocusedLast;
+  // AI聊天内容状态
   const [value, setValue] = React.useState('');
 
+  // 用户输入内容状态
   const [input, setInput] = React.useState('');
 
+  // 获取聊天相关数据
   const chat = usePluginOption(AIChatPlugin, 'chat');
 
+  // 获取消息和状态信息
   const { messages, status } = chat;
+  // 锚点元素状态，用于定位弹出菜单
   const [anchorElement, setAnchorElement] = React.useState<HTMLElement | null>(
     null
   );
 
+  // 获取最后一条助手消息的文本内容
   const content = useLastAssistantMessage()?.parts.find(
     (part) => part.type === 'text'
   )?.text;
 
+  // 处理流式传输效果，设置锚点元素
   React.useEffect(() => {
+    console.log('流式传输状态变化');
     if (streaming) {
       const anchor = api.aiChat.node({ anchor: true });
       setTimeout(() => {
@@ -97,6 +116,7 @@ export function AIMenu() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [streaming]);
 
+  // 设置菜单打开/关闭状态
   const setOpen = (open: boolean) => {
     if (open) {
       api.aiChat.show();
@@ -105,22 +125,27 @@ export function AIMenu() {
     }
   };
 
+  // 显示菜单
   const show = (anchorElement: HTMLElement) => {
     setAnchorElement(anchorElement);
     setOpen(true);
   };
 
+  // 编辑器聊天功能的配置和事件处理
   useEditorChat({
     chat,
+    // 当打开块选择时的处理函数
     onOpenBlockSelection: (blocks: NodeEntry[]) => {
       show(editor.api.toDOMNode(blocks.at(-1)![0])!);
     },
+    // 当打开状态改变时的处理函数
     onOpenChange: (open) => {
       if (!open) {
         setAnchorElement(null);
         setInput('');
       }
     },
+    // 当打开光标时的处理函数
     onOpenCursor: () => {
       const [ancestor] = editor.api.block({ highest: true })!;
 
@@ -132,11 +157,13 @@ export function AIMenu() {
 
       show(editor.api.toDOMNode(ancestor)!);
     },
+    // 当打开选择时的处理函数
     onOpenSelection: () => {
       show(editor.api.toDOMNode(editor.api.blocks().at(-1)![0])!);
     },
   });
 
+  // 设置ESC快捷键处理
   useHotkeys('esc', () => {
     api.aiChat.stop();
 
