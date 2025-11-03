@@ -86,6 +86,8 @@ export async function POST(req: NextRequest) {
         console.log("toolname")
         console.log('toolName', toolName);
         toolName = 'generate';
+        // TODO: 带处理代码逻辑内容，先强制generate 了
+        // 后续根据实际情况再处理其他工具
 
         if (!toolName) {
           const { object: AIToolName } = await generateObject({
