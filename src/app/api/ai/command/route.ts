@@ -25,19 +25,22 @@ import {
   getEditPrompt,
   getGeneratePrompt,
 } from './prompts';
-
+import { console } from 'inspector';
 
 export async function POST(req: NextRequest) {
+  console.log('接受请求');
   try {
     const body = await req.json();
-    const {
-      apiKey: key,
-      ctx,
-      messages: messagesRaw = [],
-      model,
-    } = body;
+    console.log(body);
 
-    // Validate required fields
+    console.log('📥 Received request:', {
+      method: req.method,
+      url: req.url,
+      body: body, // ⬅️ 打印请求体
+    });
+
+    const { apiKey: key, ctx, messages: messagesRaw = [], model } = body;
+    // // Validate required fields
     if (!ctx || !ctx.children) {
       return NextResponse.json(
         { error: 'Missing required context or children field' },
@@ -102,7 +105,7 @@ export async function POST(req: NextRequest) {
           experimental_transform: markdownJoinerTransform(),
           model: deepseekProvider(model || 'deepseek-chat'),
           // Not used
-          prompt: '',
+          prompt: '进行注释',
           tools: {
             comment: getCommentTool(editor, {
               messagesRaw,
